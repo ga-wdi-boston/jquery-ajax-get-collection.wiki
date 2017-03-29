@@ -14,7 +14,8 @@ Each of the following will have a master and a solution branch. The master branc
 
 ## Instructions for preparing the master branch from previous solution branch
 - Do this just like you would prepare a repo from template
-- add the previous as a remote
+- Add the previous lesson as a remote: `git remote add <repo_name> <repo_url>`
+- Fetch the remote `git fetch <repo_name>`
 - `git diff <remote>/solution --name-status`
 - `git checkout <remote> <file_name>`
 - etc etc...
