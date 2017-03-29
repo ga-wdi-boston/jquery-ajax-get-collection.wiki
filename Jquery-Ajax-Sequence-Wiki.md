@@ -12,7 +12,12 @@ Each of the following will have a master and a solution branch. The solution bra
 
 5. Jquery Ajax Post
 
-Instructions on rebasing:
+## Instructions for preparing the master branch from previous solution branch
+- Do this just like you would prepare a repo from template
+- add the previous as a remote
+- git diff theRemote --name-status
+- git checkout theRemote
+- etc etc...
 
 ## Steps for each talk should go something like this:
 
