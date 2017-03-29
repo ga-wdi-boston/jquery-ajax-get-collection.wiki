@@ -1,6 +1,6 @@
 Welcome to the jquery-ajax-get-collection wiki!
 
-Each of the following will have a master and a solution branch. The solution branch should be rebased from the previous lessons' master branch so that the code flows correctly.
+Each of the following will have a master and a solution branch. The master branch should be based on the previous lessons' solution branch so that the code flows correctly.
 
 1. Jquery Ajax Get Collection
 
@@ -15,8 +15,8 @@ Each of the following will have a master and a solution branch. The solution bra
 ## Instructions for preparing the master branch from previous solution branch
 - Do this just like you would prepare a repo from template
 - add the previous as a remote
-- git diff theRemote --name-status
-- git checkout theRemote
+- `git diff <remote>/solution --name-status`
+- `git checkout <remote> <file_name>`
 - etc etc...
 
 ## Steps for each talk should go something like this:
