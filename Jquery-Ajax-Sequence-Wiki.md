@@ -4,9 +4,9 @@ Each of the following will have a master and a solution branch. The master branc
 
 1. Jquery Ajax Get Collection
 
-2. Jquery Ajax Get Item
+2. Jquery Ajax Get Element
 
-3. Jquery Ajax Delete Item
+3. Jquery Ajax Delete
 
 4. Jquery Ajax Patch
 
