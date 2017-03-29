@@ -14,3 +14,33 @@ Each of the following will have a master and a solution branch. The solution bra
 
 Instructions on rebasing:
 
+## Steps for each talk should go something like this:
+
+### Prepare training repo
+
+### Set up server
+ - run server
+
+### Demo 1
+
+use browser to HTTP verb the resource
+
+### Demo 2
+use Curl to HTTP verb the resource
+
+### Code Along: `curl`
+write curl command to script
+
+### Code Along: Ajax to do same thing
+
+- Add form to `index.html`.
+- Add a submit input to the form.
+- Add a submit handler to the form in the document ready event in `assets/scripts/index.js`.
+- Add a success and fail handler to `assets/scripts/books/ui.js`.
+- Add a method in `assets/scripts/books/api.js` that:
+  - uses the HTTP verb (i.e. `GET`)
+  - uses appropriate resource url (i.e. `/books`)
+  - returns the Ajax call object (promise?)
+
+- Within scripts/index.js, and within the `document.onReady()` call (shorthand: `$(() => {}`), invoke the HTTP verb event method (i.e. `onGetBooks`) from the submit handler, passing the success and fail callbacks.
+- possibly adjust index.html form to have an id / class to target it appropriately within the submit handler within `index.js` 
