@@ -14,10 +14,10 @@ Each of the following will have a master and a solution branch. The master branc
 
 ## Instructions for preparing the master branch from previous solution branch
 - Do this just like you would prepare a repo from template
-- Add the previous lesson as a remote: `git remote add <repo_name> <repo_url>`
-- Fetch the remote `git fetch <repo_name>`
-- `git diff <remote>/solution --name-status`
-- `git checkout <remote> <file_name>`
+- Add the previous lesson as a remote: `git remote add previous <previous talk's url>`
+- Fetch the remote `git fetch previous`
+- `git diff previous/solution --name-status`
+- `git checkout previous/solution <code file or directory name name>`
 - etc etc...
 
 ## Steps for each talk should go something like this:
